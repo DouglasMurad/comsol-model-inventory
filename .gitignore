@@ -1,0 +1,11 @@
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/inventory.py
+!/examples/demo.py
+!/docs/reports.md
+!/docs/demo.svg
+!/tests/test_inventory.py
+!/.github/workflows/tests.yml

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380"><rect width="760" height="380" rx="15" fill="#101c2b"/><g font-family="Consolas, monospace" font-size="18" xml:space="preserve"><text x="28" y="36" fill="#84bfff">$ python examples/demo.py</text>
+<text x="28" y="65" fill="#ffffff">COMSOL model inventory   /   synthetic demo</text>
+<text x="28" y="94" fill="#d0deeb">7 files   6 models   0 scan issues</text>
+<text x="28" y="123" fill="#d0deeb"></text>
+<text x="28" y="152" fill="#59dfc5">pairs.csv</text>
+<text x="28" y="181" fill="#d0deeb">series_a/blank/sample.mph          present</text>
+<text x="28" y="210" fill="#ffc875">series_b/blank/sample.mph          not_observed</text>
+<text x="28" y="239" fill="#ff998d">series_c/blank/trial.mph           empty</text>
+<text x="28" y="268" fill="#d0deeb"></text>
+<text x="28" y="297" fill="#59dfc5">matching_hashes.csv</text>
+<text x="28" y="326" fill="#d0deeb">copy/renamed.mph                   8ed3f6ad685b</text>
+<text x="28" y="355" fill="#d0deeb">series_a/blank/sample.mph          8ed3f6ad685b</text>
+</g></svg>
